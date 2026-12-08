@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Flexia – Réponses WhatsApp, sites et vidéos pub avec l’IA</title>
+<meta name="claude:search" content="Page de présentation de Flexia, une agence IA d’Abidjan pour petites entreprises. Elle propose trois services : réponses automatiques sur WhatsApp, création de site d’une page et vidéos publicitaires courtes. Trois packs mensuels en FCFA et un bouton de contact WhatsApp. Style clair, bleu profond et vert.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F8FA; --surface:#FFFFFF; --ink:#0E2A47; --muted:#4B6177; --line:#D5DEE6;
+  --brand:#0B7A4B; --brand-ink:#FFFFFF; --sun:#F77F00; --bubble-in:#FFFFFF; --bubble-out:#D7F5E3;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1A2C; --surface:#10253B; --ink:#EAF1F7; --muted:#9FB3C5; --line:#23405C;
+    --brand:#2FBF84; --brand-ink:#06251A; --sun:#FF9A33; --bubble-in:#1B3550; --bubble-out:#14503A;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1A2C; --surface:#10253B; --ink:#EAF1F7; --muted:#9FB3C5; --line:#23405C;
+  --brand:#2FBF84; --brand-ink:#06251A; --sun:#FF9A33; --bubble-in:#1B3550; --bubble-out:#14503A;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.12;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.1rem,6.5vw,3.6rem);font-weight:800}
+h2{font-size:clamp(1.6rem,4.5vw,2.3rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:600}
+p{margin:0 0 1em;max-width:62ch}
+.wrap{max-width:1050px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:1.5rem;color:var(--ink);text-decoration:none}
+.logo i{font-style:normal;color:var(--sun)}
+.btn{display:inline-block;background:var(--brand);color:var(--brand-ink);font-weight:700;text-decoration:none;padding:14px 22px;border-radius:10px;border:2px solid var(--brand)}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
+.hero{display:grid;gap:36px;align-items:center;padding-top:28px}
+@media(min-width:820px){.hero{grid-template-columns:1.15fr .85fr}}
+.lead{font-size:1.15rem;color:var(--muted)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.chat{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;max-width:380px;justify-self:center;width:100%}
+.chat small{display:block;color:var(--muted);margin-bottom:10px;font-size:.82rem}
+.b{padding:10px 14px;border-radius:14px;margin:8px 0;max-width:88%;font-size:.95rem;line-height:1.4;border:1px solid var(--line)}
+.b.in{background:var(--bubble-in);border-bottom-left-radius:4px}
+.b.out{background:var(--bubble-out);margin-left:auto;border-bottom-right-radius:4px}
+.services{display:grid;gap:18px}
+@media(min-width:760px){.services{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card p{color:var(--muted);margin:0}
+.ico{font-size:1.8rem;display:block;margin-bottom:6px}
+.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:14px}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start}
+.steps li::before{content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:700}
+.packs{display:grid;gap:18px;align-items:stretch}
+@media(min-width:860px){.packs{grid-template-columns:repeat(3,1fr)}}
+.pack{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column}
+.pack.best{border:2px solid var(--brand)}
+.tag{align-self:flex-start;background:var(--sun);color:#1b1000;font-weight:700;font-size:.85rem;padding:3px 10px;border-radius:99px;margin-bottom:10px}
+.price{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:2.2rem;font-weight:800;margin:6px 0 2px}
+.price span{font-size:1rem;font-weight:600;color:var(--muted)}
+.pack ul{padding-left:1.2em;margin:14px 0 22px;flex:1}
+.pack li{margin:6px 0}
+.pack .btn{text-align:center}
+.note{color:var(--muted);font-size:.95rem;margin-top:18px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+details p{margin:10px 0 0;color:var(--muted)}
+.final{background:var(--ink);color:var(--bg);border-radius:20px;padding:36px 24px;text-align:center}
+.final p{margin:0 auto 18px;color:inherit}
+.final .btn{background:var(--sun);border-color:var(--sun);color:#1b1000}
+footer{padding:28px 0 40px;color:var(--muted);font-size:.92rem;text-align:center}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="logo" href="#">Flexi<i>a</i></a>
+    <a class="btn" href="#packs">Voir les prix</a>
+  </div>
+
+  <section class="hero" style="padding-top:28px">
+    <div>
+      <h1>Répondez à vos clients tout de suite. Vendez plus.</h1>
+      <p class="lead">Flexia aide les petites entreprises d’Abidjan à ne plus perdre de clients : réponses rapides sur WhatsApp, un site simple et des vidéos pub courtes, tout fait avec l’IA.</p>
+      <div class="cta">
+        <a class="btn" href="https://wa.me/2250575503838?text=Bonjour%20Flexia%2C%20je%20veux%20en%20savoir%20plus" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+        <a class="btn alt" href="#packs">Voir les 3 packs</a>
+      </div>
+    </div>
+    <div class="chat" aria-label="Exemple de conversation WhatsApp">
+      <small>Exemple de conversation</small>
+      <div class="b in">Bonjour, la voiture est disponible demain ?</div>
+      <div class="b out">Bonjour ! Oui, elle est disponible. Je vous envoie le prix et les photos tout de suite.</div>
+      <div class="b in">Parfait, c’est combien pour 3 jours ?</div>
+      <div class="b out">Je vous prépare le devis. Souhaitez-vous la réserver aujourd’hui ?</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Un client qui attend, c’est un client qui part</h2>
+    <p>Quand vous répondez tard, le client va voir ailleurs. Flexia répond pour vous, relance ceux qui hésitent et vous montre qui est prêt à acheter.</p>
+  </section>
+
+  <section>
+    <h2>Nos 3 services</h2>
+    <div class="services">
+      <div class="card"><span class="ico">💬</span><h3>Réponses WhatsApp</h3><p>Réponses rapides aux questions sur les prix et la disponibilité, messages de relance et tableau de suivi des clients.</p></div>
+      <div class="card"><span class="ico">🌐</span><h3>Site d’une page</h3><p>Une page claire qui présente votre activité, vos produits et un bouton pour vous écrire sur WhatsApp.</p></div>
+      <div class="card"><span class="ico">🎬</span><h3>Vidéos pub courtes</h3><p>Des vidéos de 15 secondes pour Facebook, TikTok et Instagram, afin de présenter vos produits.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Comment ça marche</h2>
+    <ol class="steps">
+      <li><div><strong>Vous nous parlez de votre activité.</strong><br>Vos produits, vos prix et les questions que vos clients posent souvent.</div></li>
+      <li><div><strong>Nous préparons tout.</strong><br>Réponses, messages de relance, site ou vidéos selon votre pack.</div></li>
+      <li><div><strong>Vous répondez plus vite et vous suivez vos ventes.</strong><br>Nous ajustons chaque mois selon vos résultats.</div></li>
+    </ol>
+  </section>
+
+  <section id="packs">
+    <h2>Choisissez votre pack</h2>
+    <p>Des prix pensés pour les petites entreprises. Paiement mensuel, sans gros investissement au départ.</p>
+    <div class="packs">
+      <div class="pack">
+        <h3>Essentiel</h3>
+        <div class="price">15 000 <span>FCFA / mois</span></div>
+        <p style="color:var(--muted)">Pour arrêter de perdre des clients sur WhatsApp.</p>
+        <ul>
+          <li>Réponses prêtes aux questions fréquentes</li>
+          <li>Messages de relance</li>
+          <li>Tableau de suivi des clients</li>
+        </ul>
+        <a class="btn" href="https://wa.me/2250575503838?text=Bonjour%20Flexia%2C%20je%20choisis%20le%20pack%20Essentiel" target="_blank" rel="noopener">Choisir Essentiel</a>
+      </div>
+      <div class="pack best">
+        <span class="tag">Le plus choisi</span>
+        <h3>Croissance</h3>
+        <div class="price">40 000 <span>FCFA / mois</span></div>
+        <p style="color:var(--muted)">Pour être visible et répondre vite.</p>
+        <ul>
+          <li>Tout le pack Essentiel</li>
+          <li>Site d’une page avec bouton WhatsApp</li>
+          <li>Modifications du site chaque mois</li>
+        </ul>
+        <a class="btn" href="https://wa.me/2250575503838?text=Bonjour%20Flexia%2C%20je%20choisis%20le%20pack%20Croissance" target="_blank" rel="noopener">Choisir Croissance</a>
+      </div>
+      <div class="pack">
+        <h3>Complet</h3>
+        <div class="price">75 000 <span>FCFA / mois</span></div>
+        <p style="color:var(--muted)">Pour attirer de nouveaux clients.</p>
+        <ul>
+          <li>Tout le pack Croissance</li>
+          <li>4 vidéos pub de 15 secondes par mois</li>
+          <li>Conseils pour publier sur les réseaux</li>
+        </ul>
+        <a class="btn" href="https://wa.me/2250575503838?text=Bonjour%20Flexia%2C%20je%20choisis%20le%20pack%20Complet" target="_blank" rel="noopener">Choisir Complet</a>
+      </div>
+    </div>
+    <p class="note">Le nom de domaine du site (par exemple monsite.com) est en option. Prix de lancement, susceptibles de changer.</p>
+  </section>
+
+  <section>
+    <h2>Questions fréquentes</h2>
+    <details><summary>Dois-je savoir utiliser l’IA ?</summary><p>Non. Nous préparons tout et nous vous expliquons simplement comment l’utiliser.</p></details>
+    <details><summary>Puis-je changer de pack ?</summary><p>Oui. Vous pouvez passer à un pack plus complet quand votre activité grandit.</p></details>
+    <details><summary>Pour quel type d’entreprise ?</summary><p>Boutiques en ligne, loueurs de voitures, restaurants, coachs et autres petites entreprises qui reçoivent des demandes sur WhatsApp.</p></details>
+  </section>
+
+  <section>
+    <div class="final">
+      <h2>Parlons de votre entreprise</h2>
+      <p>Écrivez-nous sur WhatsApp. Nous vous conseillons le pack qui vous convient.</p>
+      <a class="btn" href="https://wa.me/2250575503838?text=Bonjour%20Flexia%2C%20je%20veux%20en%20savoir%20plus" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+    </div>
+  </section>
+
+  <footer>Flexia · Abidjan, Côte d’Ivoire</footer>
+</div>
+</body>
+</html>
